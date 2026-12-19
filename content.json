@@ -1,0 +1,92 @@
+[
+    {
+        "id": 1,
+        "version": 1,
+        "date": "2026-03-03",
+        "author": "Arnold Bennett",
+        "title": "The Old Wives' Tale",
+        "cover": "covers/sample-cover-1.webp",
+        "file": "books/arnold-bennett_the-old-wives-tale.html"
+    },
+    {
+        "id": 2,
+        "version": 1,
+        "date": "2026-03-18",
+        "author": "Booth Tarkington",
+        "title": "The Magnificent Ambersons",
+        "cover": "covers/sample-cover-2.webp",
+        "file": "books/booth-tarkington_the-magnificent-ambersons.html"
+    },
+    {
+        "id": 3,
+        "version": 1,
+        "date": "2026-04-02",
+        "author": "E. M. Forster",
+        "title": "A Room with a View",
+        "cover": "covers/sample-cover-3.webp",
+        "file": "books/e-m-forster_a-room-with-a-view.html"
+    },
+    {
+        "id": 4,
+        "version": 1,
+        "date": "2026-04-21",
+        "author": "Edith Wharton",
+        "title": "The House of Mirth",
+        "cover": "covers/sample-cover-4.webp",
+        "file": "books/edith-wharton_the-house-of-mirth.html"
+    },
+    {
+        "id": 5,
+        "version": 1,
+        "date": "2026-05-05",
+        "author": "Ernest Hemingway",
+        "title": "A Farewell to Arms",
+        "cover": "covers/sample-cover-5.webp",
+        "file": "books/ernest-hemingway_a-farewell-to-arms.html"
+    },
+    {
+        "id": 6,
+        "version": 1,
+        "date": "2026-05-19",
+        "author": "Jack London",
+        "title": "The Call of the Wild",
+        "cover": "covers/sample-cover-6.webp",
+        "file": "books/jack-london_the-call-of-the-wild.html"
+    },
+    {
+        "id": 7,
+        "version": 1,
+        "date": "2026-06-07",
+        "author": "Joseph Conrad",
+        "title": "Lord Jim",
+        "cover": "covers/sample-cover-7.webp",
+        "file": "books/joseph-conrad_lord-jim.html"
+    },
+    {
+        "id": 8,
+        "version": 1,
+        "date": "2026-06-24",
+        "author": "Richard Hughes",
+        "title": "A High Wind in Jamaica",
+        "cover": "covers/sample-cover-8.webp",
+        "file": "books/richard-hughes_a-high-wind-in-jamaica.html"
+    },
+    {
+        "id": 9,
+        "version": 1,
+        "date": "2026-07-12",
+        "author": "Rudyard Kipling",
+        "title": "Kim",
+        "cover": "covers/sample-cover-9.webp",
+        "file": "books/rudyard-kipling_kim.html"
+    },
+    {
+        "id": 10,
+        "version": 1,
+        "date": "2026-08-01",
+        "author": "Sinclair Lewis",
+        "title": "Main Street",
+        "cover": "covers/sample-cover-10.webp",
+        "file": "books/sinclair-lewis_main-street.html"
+    }
+]
