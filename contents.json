@@ -2,7 +2,7 @@
     {
         "id": 1,
         "date": "2026-03-03",
-        "name": "Arnold Bennett",
+        "creator": "Arnold Bennett",
         "title": "The Old Wives' Tale",
         "image": "images/sample-image-1.webp",
         "file": "contents/arnold-bennett_the-old-wives-tale.html"
@@ -10,7 +10,7 @@
     {
         "id": 2,
         "date": "2026-03-18",
-        "name": "Booth Tarkington",
+        "creator": "Booth Tarkington",
         "title": "The Magnificent Ambersons",
         "image": "images/sample-image-2.webp",
         "file": "contents/booth-tarkington_the-magnificent-ambersons.html"
@@ -18,7 +18,7 @@
     {
         "id": 3,
         "date": "2026-04-02",
-        "name": "E. M. Forster",
+        "creator": "E. M. Forster",
         "title": "A Room with a View",
         "image": "images/sample-image-3.webp",
         "file": "contents/e-m-forster_a-room-with-a-view.html"
@@ -26,7 +26,7 @@
     {
         "id": 4,
         "date": "2026-04-21",
-        "name": "Edith Wharton",
+        "creator": "Edith Wharton",
         "title": "The House of Mirth",
         "image": "images/sample-image-4.webp",
         "file": "contents/edith-wharton_the-house-of-mirth.html"
@@ -34,7 +34,7 @@
     {
         "id": 5,
         "date": "2026-05-05",
-        "name": "Ernest Hemingway",
+        "creator": "Ernest Hemingway",
         "title": "A Farewell to Arms",
         "image": "images/sample-image-5.webp",
         "file": "contents/ernest-hemingway_a-farewell-to-arms.html"
@@ -42,7 +42,7 @@
     {
         "id": 6,
         "date": "2026-05-19",
-        "name": "Jack London",
+        "creator": "Jack London",
         "title": "The Call of the Wild",
         "image": "images/sample-image-6.webp",
         "file": "contents/jack-london_the-call-of-the-wild.html"
@@ -50,7 +50,7 @@
     {
         "id": 7,
         "date": "2026-06-07",
-        "name": "Joseph Conrad",
+        "creator": "Joseph Conrad",
         "title": "Lord Jim",
         "image": "images/sample-image-7.webp",
         "file": "contents/joseph-conrad_lord-jim.html"
@@ -58,7 +58,7 @@
     {
         "id": 8,
         "date": "2026-06-24",
-        "name": "Richard Hughes",
+        "creator": "Richard Hughes",
         "title": "A High Wind in Jamaica",
         "image": "images/sample-image-8.webp",
         "file": "contents/richard-hughes_a-high-wind-in-jamaica.html"
@@ -66,7 +66,7 @@
     {
         "id": 9,
         "date": "2026-07-12",
-        "name": "Rudyard Kipling",
+        "creator": "Rudyard Kipling",
         "title": "Kim",
         "image": "images/sample-image-9.webp",
         "file": "contents/rudyard-kipling_kim.html"
@@ -74,7 +74,7 @@
     {
         "id": 10,
         "date": "2026-08-01",
-        "name": "Sinclair Lewis",
+        "creator": "Sinclair Lewis",
         "title": "Main Street",
         "image": "images/sample-image-10.webp",
         "file": "contents/sinclair-lewis_main-street.html"
