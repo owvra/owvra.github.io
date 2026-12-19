@@ -2,81 +2,81 @@
     {
         "id": 1,
         "date": "2026-03-03",
-        "author": "Arnold Bennett",
+        "name": "Arnold Bennett",
         "title": "The Old Wives' Tale",
-        "cover": "images/sample-cover-1.webp",
+        "image": "images/sample-image-1.webp",
         "file": "contents/arnold-bennett_the-old-wives-tale.html"
     },
     {
         "id": 2,
         "date": "2026-03-18",
-        "author": "Booth Tarkington",
+        "name": "Booth Tarkington",
         "title": "The Magnificent Ambersons",
-        "cover": "images/sample-cover-2.webp",
+        "image": "images/sample-image-2.webp",
         "file": "contents/booth-tarkington_the-magnificent-ambersons.html"
     },
     {
         "id": 3,
         "date": "2026-04-02",
-        "author": "E. M. Forster",
+        "name": "E. M. Forster",
         "title": "A Room with a View",
-        "cover": "images/sample-cover-3.webp",
+        "image": "images/sample-image-3.webp",
         "file": "contents/e-m-forster_a-room-with-a-view.html"
     },
     {
         "id": 4,
         "date": "2026-04-21",
-        "author": "Edith Wharton",
+        "name": "Edith Wharton",
         "title": "The House of Mirth",
-        "cover": "images/sample-cover-4.webp",
+        "image": "images/sample-image-4.webp",
         "file": "contents/edith-wharton_the-house-of-mirth.html"
     },
     {
         "id": 5,
         "date": "2026-05-05",
-        "author": "Ernest Hemingway",
+        "name": "Ernest Hemingway",
         "title": "A Farewell to Arms",
-        "cover": "images/sample-cover-5.webp",
+        "image": "images/sample-image-5.webp",
         "file": "contents/ernest-hemingway_a-farewell-to-arms.html"
     },
     {
         "id": 6,
         "date": "2026-05-19",
-        "author": "Jack London",
+        "name": "Jack London",
         "title": "The Call of the Wild",
-        "cover": "images/sample-cover-6.webp",
+        "image": "images/sample-image-6.webp",
         "file": "contents/jack-london_the-call-of-the-wild.html"
     },
     {
         "id": 7,
         "date": "2026-06-07",
-        "author": "Joseph Conrad",
+        "name": "Joseph Conrad",
         "title": "Lord Jim",
-        "cover": "images/sample-cover-7.webp",
+        "image": "images/sample-image-7.webp",
         "file": "contents/joseph-conrad_lord-jim.html"
     },
     {
         "id": 8,
         "date": "2026-06-24",
-        "author": "Richard Hughes",
+        "name": "Richard Hughes",
         "title": "A High Wind in Jamaica",
-        "cover": "images/sample-cover-8.webp",
+        "image": "images/sample-image-8.webp",
         "file": "contents/richard-hughes_a-high-wind-in-jamaica.html"
     },
     {
         "id": 9,
         "date": "2026-07-12",
-        "author": "Rudyard Kipling",
+        "name": "Rudyard Kipling",
         "title": "Kim",
-        "cover": "images/sample-cover-9.webp",
+        "image": "images/sample-image-9.webp",
         "file": "contents/rudyard-kipling_kim.html"
     },
     {
         "id": 10,
         "date": "2026-08-01",
-        "author": "Sinclair Lewis",
+        "name": "Sinclair Lewis",
         "title": "Main Street",
-        "cover": "images/sample-cover-10.webp",
+        "image": "images/sample-image-10.webp",
         "file": "contents/sinclair-lewis_main-street.html"
     }
 ]
