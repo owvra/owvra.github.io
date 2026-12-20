@@ -1,6 +1,7 @@
 [
     {
         "id": 1,
+        "version": 1,
         "date": "2026-03-03",
         "creator": "Arnold Bennett",
         "title": "The Old Wives' Tale",
@@ -9,6 +10,7 @@
     },
     {
         "id": 2,
+        "version": 1,
         "date": "2026-03-18",
         "creator": "Booth Tarkington",
         "title": "The Magnificent Ambersons",
@@ -17,6 +19,7 @@
     },
     {
         "id": 3,
+        "version": 1,
         "date": "2026-04-02",
         "creator": "E. M. Forster",
         "title": "A Room with a View",
@@ -25,6 +28,7 @@
     },
     {
         "id": 4,
+        "version": 1,
         "date": "2026-04-21",
         "creator": "Edith Wharton",
         "title": "The House of Mirth",
@@ -33,6 +37,7 @@
     },
     {
         "id": 5,
+        "version": 1,
         "date": "2026-05-05",
         "creator": "Ernest Hemingway",
         "title": "A Farewell to Arms",
@@ -41,6 +46,7 @@
     },
     {
         "id": 6,
+        "version": 1,
         "date": "2026-05-19",
         "creator": "Jack London",
         "title": "The Call of the Wild",
@@ -49,6 +55,7 @@
     },
     {
         "id": 7,
+        "version": 1,
         "date": "2026-06-07",
         "creator": "Joseph Conrad",
         "title": "Lord Jim",
@@ -57,6 +64,7 @@
     },
     {
         "id": 8,
+        "version": 1,
         "date": "2026-06-24",
         "creator": "Richard Hughes",
         "title": "A High Wind in Jamaica",
@@ -65,6 +73,7 @@
     },
     {
         "id": 9,
+        "version": 1,
         "date": "2026-07-12",
         "creator": "Rudyard Kipling",
         "title": "Kim",
@@ -73,6 +82,7 @@
     },
     {
         "id": 10,
+        "version": 1,
         "date": "2026-08-01",
         "creator": "Sinclair Lewis",
         "title": "Main Street",
