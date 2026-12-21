@@ -1,92 +1,92 @@
 [
     {
         "id": 1,
-        "version": 2,
-        "date": "2026-03-03",
-        "creator": "Arnold Bennett",
-        "title": "The Old Wives' Tale",
+        "version": 1,
+        "date": "2026-12-01",
+        "creator": "Charles Dickens",
+        "title": "A Tale of Two Cities",
         "image": "images/sample-image-1.webp",
-        "file": "contents/arnold-bennett_the-old-wives-tale.html"
+        "file": "contents/a-tale-of-two-cities.html"
     },
     {
         "id": 2,
         "version": 1,
-        "date": "2026-03-18",
-        "creator": "Booth Tarkington",
-        "title": "The Magnificent Ambersons",
+        "date": "2026-12-02",
+        "creator": "Charles Dickens",
+        "title": "David Copperfield",
         "image": "images/sample-image-2.webp",
-        "file": "contents/booth-tarkington_the-magnificent-ambersons.html"
+        "file": "contents/david-copperfield.html"
     },
     {
         "id": 3,
         "version": 1,
-        "date": "2026-04-02",
-        "creator": "E. M. Forster",
-        "title": "A Room with a View",
+        "date": "2026-12-03",
+        "creator": "Charles Dickens",
+        "title": "Great Expectations",
         "image": "images/sample-image-3.webp",
-        "file": "contents/e-m-forster_a-room-with-a-view.html"
+        "file": "contents/great-expectations.html"
     },
     {
         "id": 4,
         "version": 1,
-        "date": "2026-04-21",
-        "creator": "Edith Wharton",
-        "title": "The House of Mirth",
+        "date": "2026-12-04",
+        "creator": "Charlotte Brontë",
+        "title": "Jane Eyre",
         "image": "images/sample-image-4.webp",
-        "file": "contents/edith-wharton_the-house-of-mirth.html"
+        "file": "contents/jane-eyre.html"
     },
     {
         "id": 5,
         "version": 1,
-        "date": "2026-05-05",
-        "creator": "Ernest Hemingway",
-        "title": "A Farewell to Arms",
+        "date": "2026-12-05",
+        "creator": "Louisa May Alcott",
+        "title": "Little Women",
         "image": "images/sample-image-5.webp",
-        "file": "contents/ernest-hemingway_a-farewell-to-arms.html"
+        "file": "contents/little-women.html"
     },
     {
         "id": 6,
         "version": 1,
-        "date": "2026-05-19",
-        "creator": "Jack London",
-        "title": "The Call of the Wild",
+        "date": "2026-12-06",
+        "creator": "Herman Melville",
+        "title": "Moby Dick",
         "image": "images/sample-image-6.webp",
-        "file": "contents/jack-london_the-call-of-the-wild.html"
+        "file": "contents/moby-dick.html"
     },
     {
         "id": 7,
         "version": 1,
-        "date": "2026-06-07",
-        "creator": "Joseph Conrad",
-        "title": "Lord Jim",
+        "date": "2026-12-07",
+        "creator": "Charles Dickens",
+        "title": "Oliver Twist",
         "image": "images/sample-image-7.webp",
-        "file": "contents/joseph-conrad_lord-jim.html"
+        "file": "contents/oliver-twist.html"
     },
     {
         "id": 8,
         "version": 1,
-        "date": "2026-06-24",
-        "creator": "Richard Hughes",
-        "title": "A High Wind in Jamaica",
+        "date": "2026-12-08",
+        "creator": "Jane Austen",
+        "title": "Pride and Prejudice",
         "image": "images/sample-image-8.webp",
-        "file": "contents/richard-hughes_a-high-wind-in-jamaica.html"
+        "file": "contents/pride-and-prejudice.html"
     },
     {
         "id": 9,
         "version": 1,
-        "date": "2026-07-12",
-        "creator": "Rudyard Kipling",
-        "title": "Kim",
+        "date": "2026-12-09",
+        "creator": "Nathaniel Hawthorne",
+        "title": "The Scarlet Letter",
         "image": "images/sample-image-9.webp",
-        "file": "contents/rudyard-kipling_kim.html"
+        "file": "contents/the-scarlet-letter.html"
     },
     {
         "id": 10,
         "version": 1,
-        "date": "2026-08-01",
-        "creator": "Sinclair Lewis",
-        "title": "Main Street",
+        "date": "2026-12-10",
+        "creator": "Emily Brontë",
+        "title": "Wuthering Heights",
         "image": "images/sample-image-10.webp",
-        "file": "contents/sinclair-lewis_main-street.html"
+        "file": "contents/wuthering-heights.html"
     }
 ]
